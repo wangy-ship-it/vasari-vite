@@ -1,0 +1,142 @@
+.about-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.about-content {
+  background: var(--umber);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-md);
+  padding: 3rem;
+}
+
+.about-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--antique-gold);
+  letter-spacing: 0.15em;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.about-section {
+  margin-bottom: 2.5rem;
+}
+
+.about-section:last-child {
+  margin-bottom: 0;
+}
+
+.about-section h2 {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  color: var(--cream);
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--stone);
+}
+
+.about-section p {
+  color: var(--parchment);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.about-section p:last-child {
+  margin-bottom: 0;
+}
+
+.feature-list,
+.period-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.feature-list li,
+.period-list li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(61, 54, 50, 0.5);
+  color: var(--parchment);
+  line-height: 1.6;
+}
+
+.feature-list li:last-child,
+.period-list li:last-child {
+  border-bottom: none;
+}
+
+.feature-list strong {
+  color: var(--antique-gold);
+  font-family: var(--font-heading);
+}
+
+.period-name {
+  font-family: var(--font-heading);
+  font-weight: 500;
+}
+
+.period-name.prima {
+  color: var(--prima-gold);
+}
+
+.period-name.seconda {
+  color: var(--seconda-terracotta);
+}
+
+.period-name.terza {
+  color: var(--terza-ultramarine);
+}
+
+.progress-stats {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin: 1.5rem 0;
+}
+
+.progress-stat {
+  text-align: center;
+}
+
+.stat-number {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  color: var(--antique-gold);
+}
+
+.stat-text {
+  font-size: 0.9rem;
+  color: var(--warm-gray);
+}
+
+.progress-note {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--stone);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .about-page {
+    padding: 1rem;
+  }
+
+  .about-content {
+    padding: 1.5rem;
+  }
+
+  .about-title {
+    font-size: 1.5rem;
+  }
+
+  .progress-stats {
+    gap: 2rem;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+}

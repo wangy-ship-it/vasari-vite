@@ -1,0 +1,82 @@
+.timeline-ruler {
+  position: sticky;
+  top: 200px;
+  background: linear-gradient(180deg, var(--umber) 0%, rgba(42, 36, 32, 0.95) 100%);
+  border: 1px solid var(--stone);
+  border-bottom: 2px solid var(--stone);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  padding: 1rem 1rem 0.75rem calc(200px + 1rem);
+  margin-bottom: 0;
+  z-index: var(--z-sticky);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.timeline-ruler::before {
+  content: 'ANNO DOMINI';
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: var(--warm-gray);
+  opacity: 0.6;
+}
+
+.timeline-years {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.timeline-year {
+  font-family: var(--font-label);
+  font-size: 0.85rem;
+  color: var(--warm-gray);
+  position: relative;
+  transition: color var(--duration-med);
+}
+
+.timeline-year::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 8px;
+  background: var(--stone);
+  margin-top: 4px;
+}
+
+/* Highlight century markers */
+.timeline-year[data-century="true"] {
+  color: var(--antique-gold);
+  font-weight: 600;
+}
+
+.timeline-year[data-century="true"]::after {
+  height: 12px;
+  width: 2px;
+  background: var(--antique-gold);
+}
+
+@media (max-width: 768px) {
+  .timeline-ruler {
+    padding-left: calc(140px + 1rem);
+    top: 150px;
+  }
+
+  .timeline-ruler::before {
+    display: none;
+  }
+
+  .timeline-year {
+    font-size: 0.7rem;
+  }
+
+  .timeline-year::after {
+    height: 6px;
+  }
+}

@@ -1,0 +1,71 @@
+.artist-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem 4rem;
+}
+
+.breadcrumb {
+  padding: 1rem 0;
+}
+
+.breadcrumb a {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  color: var(--warm-gray);
+  text-decoration: none;
+  transition: color var(--duration-med);
+}
+
+.breadcrumb a:hover {
+  color: var(--antique-gold);
+}
+
+.not-found {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.not-found h1 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--antique-gold);
+  margin-bottom: 1rem;
+}
+
+.not-found p {
+  color: var(--warm-gray);
+  margin-bottom: 2rem;
+}
+
+.back-link {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: var(--umber);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-sm);
+  color: var(--cream);
+  font-family: var(--font-heading);
+  text-decoration: none;
+  transition: all var(--duration-med);
+}
+
+.back-link:hover {
+  border-color: var(--antique-gold);
+  color: var(--antique-gold);
+}
+
+.artist-annotations {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+@media (max-width: 768px) {
+  .artist-page {
+    padding: 0 1rem 2rem;
+  }
+
+  .artist-annotations {
+    padding: 0;
+  }
+}

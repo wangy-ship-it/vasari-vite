@@ -1,0 +1,187 @@
+.artist-row {
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 10px 12px 10px 0;
+  border-radius: var(--radius-sm);
+  transition: all var(--duration-med) var(--ease-gentle);
+  cursor: pointer;
+  position: relative;
+  border-left: 3px solid transparent;
+  margin-left: 4px;
+}
+
+/* Alternating row backgrounds */
+.artist-row:nth-child(odd) {
+  background: rgba(45, 40, 35, 0.3);
+}
+
+.artist-row:nth-child(even) {
+  background: rgba(35, 30, 26, 0.2);
+}
+
+/* Period-colored left border accent */
+.artist-row[data-period="prima"] {
+  border-left-color: var(--prima-gold);
+}
+
+.artist-row[data-period="seconda"] {
+  border-left-color: var(--seconda-terracotta);
+}
+
+.artist-row[data-period="terza"] {
+  border-left-color: var(--terza-ultramarine);
+}
+
+.artist-row:hover {
+  background: rgba(201, 162, 39, 0.08);
+  border-left-color: var(--antique-gold);
+}
+
+.artist-row.expanded {
+  background: rgba(201, 162, 39, 0.1);
+  margin: 0.75rem 0 0.75rem 4px;
+  border-left-width: 4px;
+  border-left-color: var(--antique-gold);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.artist-row:hover .lifespan-bar {
+  box-shadow: 0 0 20px rgba(201, 162, 39, 0.3);
+}
+
+.artist-info {
+  width: 200px;
+  flex-shrink: 0;
+  padding-right: 1rem;
+  text-align: right;
+}
+
+.artist-name {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  color: var(--cream);
+  transition: color var(--duration-med);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.artist-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.artist-link:hover {
+  color: var(--antique-gold);
+}
+
+.artist-row:hover .artist-name {
+  color: var(--antique-gold);
+}
+
+.read-badge {
+  color: var(--seconda-verdaccio);
+  font-size: 0.8rem;
+}
+
+.artist-dates {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  color: var(--warm-gray);
+  letter-spacing: 0.1em;
+}
+
+.artist-discipline {
+  font-size: 0.7rem;
+  font-style: italic;
+  color: var(--stone);
+  margin-top: 2px;
+}
+
+.artwork-panel {
+  display: none;
+  margin: 1rem 0 1rem 200px;
+  padding: 2rem;
+  background: var(--umber);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-md);
+  animation: slideDown 0.4s var(--ease-gentle);
+}
+
+.artwork-panel.visible {
+  display: block;
+}
+
+.artist-description {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--parchment);
+  line-height: 1.7;
+  margin: 0 0 1rem 0;
+}
+
+.artist-summary {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--stone);
+}
+
+.summary-quote {
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.summary-quote .quote-mark {
+  position: absolute;
+  top: -0.5rem;
+  left: 0;
+  font-size: 2.5rem;
+  color: var(--antique-gold);
+  opacity: 0.4;
+  font-family: serif;
+  line-height: 1;
+}
+
+.summary-quote p {
+  font-style: italic;
+  color: var(--parchment);
+  line-height: 1.7;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.summary-chapter {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--warm-gray);
+  text-align: right;
+}
+
+.summary-chapter em {
+  color: var(--antique-gold);
+}
+
+.artwork-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .artist-info {
+    width: 140px;
+  }
+
+  .artwork-panel {
+    margin-left: 0;
+    padding: 1rem;
+  }
+
+  .artwork-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1rem;
+  }
+}

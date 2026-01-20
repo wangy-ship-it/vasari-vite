@@ -1,0 +1,159 @@
+.influence-graph-container {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 300px);
+  min-height: 500px;
+  background: var(--umber);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.influence-graph-svg {
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+
+.influence-graph-svg:active {
+  cursor: grabbing;
+}
+
+.node circle {
+  cursor: pointer;
+  transition: all var(--duration-med);
+}
+
+.node circle:hover {
+  filter: brightness(1.2);
+}
+
+.node circle.node-highlighted {
+  filter: brightness(1.3) drop-shadow(0 0 8px #00ff88);
+  animation: pulse-highlight 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse-highlight {
+  0%, 100% {
+    filter: brightness(1.3) drop-shadow(0 0 8px #00ff88);
+  }
+  50% {
+    filter: brightness(1.5) drop-shadow(0 0 16px #00ff88);
+  }
+}
+
+.link {
+  opacity: 0.6;
+  transition: opacity var(--duration-med);
+}
+
+.link:hover {
+  opacity: 1;
+}
+
+.graph-tooltip {
+  position: fixed;
+  background: var(--walnut);
+  border: 1px solid var(--antique-gold);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--cream);
+  pointer-events: none;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  max-width: 320px;
+  line-height: 1.4;
+}
+
+.graph-legend {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  background: rgba(26, 22, 20, 0.95);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+}
+
+.legend-title {
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  color: var(--warm-gray);
+  margin-bottom: 0.5rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--cream);
+  margin-bottom: 0.25rem;
+}
+
+.legend-line {
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+}
+
+.legend-line.master-student {
+  background: var(--antique-gold);
+}
+
+.legend-line.stylistic {
+  background: var(--seconda-terracotta);
+  background: repeating-linear-gradient(
+    90deg,
+    var(--seconda-terracotta),
+    var(--seconda-terracotta) 5px,
+    transparent 5px,
+    transparent 10px
+  );
+}
+
+.legend-line.collaborator {
+  background: var(--seconda-verdaccio);
+  background: repeating-linear-gradient(
+    90deg,
+    var(--seconda-verdaccio),
+    var(--seconda-verdaccio) 2px,
+    transparent 2px,
+    transparent 4px
+  );
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--cream);
+}
+
+.legend-dot.prima {
+  background: var(--prima-gold);
+}
+
+.legend-dot.seconda {
+  background: var(--seconda-terracotta);
+}
+
+.legend-dot.terza {
+  background: var(--terza-ultramarine);
+}
+
+@media (max-width: 768px) {
+  .influence-graph-container {
+    height: 400px;
+    min-height: 400px;
+  }
+
+  .graph-legend {
+    padding: 0.75rem;
+    font-size: 0.75rem;
+  }
+}

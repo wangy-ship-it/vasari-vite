@@ -1,0 +1,171 @@
+.artist-bio {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.bio-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.bio-period {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 0.5rem;
+}
+
+.bio-period[data-period="prima"] {
+  color: var(--prima-gold);
+}
+
+.bio-period[data-period="seconda"] {
+  color: var(--seconda-terracotta);
+}
+
+.bio-period[data-period="terza"] {
+  color: var(--terza-ultramarine);
+}
+
+.bio-name {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--antique-gold);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+.bio-dates {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  color: var(--cream);
+  margin-bottom: 0.25rem;
+}
+
+.bio-discipline {
+  font-style: italic;
+  color: var(--warm-gray);
+}
+
+.bio-description {
+  background: var(--umber);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.bio-description .description-label {
+  font-family: var(--font-label);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  color: var(--warm-gray);
+  margin-bottom: 0.75rem;
+}
+
+.bio-description .description-text {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--parchment);
+  line-height: 1.8;
+}
+
+.bio-vasari {
+  background: var(--umber);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.vasari-label {
+  font-family: var(--font-label);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  color: var(--warm-gray);
+  margin-bottom: 1rem;
+}
+
+.vasari-quote {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--parchment);
+  line-height: 1.8;
+  margin: 0;
+  padding: 0;
+  border: none;
+  position: relative;
+}
+
+.vasari-quote .quote-mark {
+  position: absolute;
+  top: -1rem;
+  left: -0.5rem;
+  font-size: 3rem;
+  color: var(--antique-gold);
+  opacity: 0.3;
+  font-family: serif;
+  line-height: 1;
+}
+
+.vasari-chapter {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--warm-gray);
+}
+
+.vasari-chapter em {
+  color: var(--antique-gold);
+}
+
+.reading-tracker {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.read-toggle {
+  padding: 0.75rem 1.5rem;
+  background: var(--umber);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-sm);
+  color: var(--cream);
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all var(--duration-med) var(--ease-gentle);
+}
+
+.read-toggle:hover {
+  border-color: var(--antique-gold);
+  background: rgba(201, 162, 39, 0.1);
+}
+
+.read-toggle.read {
+  background: rgba(90, 114, 71, 0.2);
+  border-color: var(--seconda-verdaccio);
+  color: var(--seconda-verdaccio);
+}
+
+.read-date {
+  font-size: 0.85rem;
+  color: var(--warm-gray);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .artist-bio {
+    padding: 1rem;
+  }
+
+  .bio-vasari {
+    padding: 1.5rem;
+  }
+
+  .reading-tracker {
+    flex-direction: column;
+  }
+}

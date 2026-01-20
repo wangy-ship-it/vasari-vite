@@ -1,0 +1,58 @@
+:root {
+  /* Color Palette */
+  --void: #0d0b09;
+  --walnut: #1a1614;
+  --umber: #2a2420;
+  --stone: #3d3632;
+  --warm-gray: #6b5f56;
+  --antique-gold: #c9a227;
+  --gold-light: #e8d48b;
+  --cream: #f5f0e6;
+  --parchment: #ebe4d4;
+
+  /* Period Colors */
+  --prima-gold: #b8952a;
+  --prima-ochre: #c4883a;
+  --seconda-terracotta: #c4654a;
+  --seconda-verdaccio: #5a7247;
+  --terza-ultramarine: #1e3a6e;
+  --terza-crimson: #8b2942;
+
+  /* Typography */
+  --font-display: 'Cinzel Decorative', serif;
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Crimson Pro', serif;
+  --font-label: 'Cormorant SC', serif;
+
+  /* Transitions */
+  --ease-gentle: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-slow: 400ms;
+  --duration-med: 250ms;
+  --duration-fast: 150ms;
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 50%;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.5);
+  --shadow-gold: 0 0 20px rgba(201, 162, 39, 0.3);
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 50;
+  --z-nav: 100;
+  --z-modal: 10000;
+  --z-overlay: 999;
+}

@@ -1,0 +1,79 @@
+.masterpiece-marker-wrapper {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.masterpiece-marker {
+  width: 12px;
+  height: 12px;
+  transform: rotate(45deg);
+  background: linear-gradient(135deg, var(--cream) 0%, var(--parchment) 100%);
+  border: 2px solid var(--antique-gold);
+  transition: all var(--duration-med) var(--ease-gentle);
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.4),
+    inset 0 1px 2px rgba(255, 255, 255, 0.3);
+  pointer-events: none;
+}
+
+/* Outer ring on hover */
+.masterpiece-marker-wrapper::before {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  transition: all var(--duration-med) var(--ease-gentle);
+}
+
+.masterpiece-marker-wrapper:hover::before {
+  border-color: var(--antique-gold);
+  transform: scale(1.2);
+  opacity: 0.6;
+}
+
+.masterpiece-marker-wrapper:hover .masterpiece-marker {
+  transform: rotate(45deg) scale(1.3);
+  background: linear-gradient(135deg, var(--antique-gold) 0%, var(--gold-light) 100%);
+  box-shadow:
+    0 0 20px rgba(201, 162, 39, 0.6),
+    0 0 40px rgba(201, 162, 39, 0.3),
+    inset 0 1px 2px rgba(255, 255, 255, 0.4);
+}
+
+/* Tooltip on hover */
+.masterpiece-marker-wrapper::after {
+  content: attr(data-title);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.4rem 0.75rem;
+  background: var(--walnut);
+  border: 1px solid var(--antique-gold);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--cream);
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: all var(--duration-med) var(--ease-gentle);
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  margin-bottom: 8px;
+}
+
+.masterpiece-marker-wrapper:hover::after {
+  opacity: 1;
+  visibility: visible;
+}

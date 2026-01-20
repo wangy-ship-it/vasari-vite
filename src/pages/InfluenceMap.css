@@ -1,0 +1,97 @@
+.influence-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem 4rem;
+}
+
+.influence-header {
+  text-align: center;
+  padding: 2rem 0 1rem;
+}
+
+.page-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--antique-gold);
+  letter-spacing: 0.15em;
+  margin-bottom: 0.5rem;
+}
+
+.page-description {
+  color: var(--warm-gray);
+  max-width: 600px;
+  margin: 0 auto;
+  font-style: italic;
+}
+
+.influence-search-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  position: relative;
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.influence-search {
+  width: 100%;
+  padding: 0.75rem 2.5rem 0.75rem 1rem;
+  background: var(--umber);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-sm);
+  color: var(--cream);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  transition: border-color var(--duration-med);
+}
+
+.influence-search::placeholder {
+  color: var(--warm-gray);
+}
+
+.influence-search:focus {
+  outline: none;
+  border-color: var(--antique-gold);
+}
+
+.influence-search-clear {
+  position: absolute;
+  right: 0.75rem;
+  background: none;
+  border: none;
+  color: var(--warm-gray);
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.25rem;
+  line-height: 1;
+  transition: color var(--duration-med);
+}
+
+.influence-search-clear:hover {
+  color: var(--cream);
+}
+
+.influence-graph-wrapper {
+  margin-top: 1rem;
+}
+
+.influence-instructions {
+  text-align: center;
+  padding: 1rem;
+  color: var(--stone);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .influence-page {
+    padding: 0 1rem 2rem;
+  }
+
+  .page-title {
+    font-size: 1.5rem;
+  }
+}

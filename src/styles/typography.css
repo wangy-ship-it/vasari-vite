@@ -1,0 +1,107 @@
+/* Typography styles */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+}
+
+h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  letter-spacing: 0.2em;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  letter-spacing: 0.15em;
+}
+
+h3 {
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  letter-spacing: 0.1em;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+h5 {
+  font-size: 1rem;
+}
+
+h6 {
+  font-size: 0.875rem;
+}
+
+p {
+  margin-bottom: 1em;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.text-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.3em;
+}
+
+.text-heading {
+  font-family: var(--font-heading);
+  letter-spacing: 0.1em;
+}
+
+.text-body {
+  font-family: var(--font-body);
+}
+
+.text-label {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--warm-gray);
+}
+
+.text-small {
+  font-size: 0.875rem;
+}
+
+.text-italic {
+  font-style: italic;
+}
+
+.text-gold {
+  color: var(--antique-gold);
+}
+
+.text-cream {
+  color: var(--cream);
+}
+
+.text-muted {
+  color: var(--warm-gray);
+}
+
+.text-center {
+  text-align: center;
+}
+
+blockquote {
+  font-style: italic;
+  color: var(--parchment);
+  padding-left: var(--spacing-lg);
+  border-left: 2px solid var(--antique-gold);
+  margin: var(--spacing-md) 0;
+}
+
+.quote-mark {
+  font-family: serif;
+  font-size: 2rem;
+  color: var(--antique-gold);
+  opacity: 0.4;
+  line-height: 1;
+}

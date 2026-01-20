@@ -1,0 +1,159 @@
+.navigation {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-nav);
+  background: linear-gradient(180deg, var(--walnut) 0%, var(--walnut) 80%, transparent 100%);
+}
+
+.periods-nav {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.period-tab {
+  position: relative;
+  width: 220px;
+  height: 100px;
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all var(--duration-slow) var(--ease-gentle);
+  background: var(--umber);
+}
+
+.period-tab::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.2;
+  transition: all var(--duration-slow) var(--ease-gentle);
+}
+
+.period-tab[data-period="all"]::before {
+  background: linear-gradient(135deg, var(--antique-gold) 0%, var(--warm-gray) 100%);
+}
+
+.period-tab[data-period="prima"]::before {
+  background: linear-gradient(135deg, var(--prima-gold) 0%, var(--prima-ochre) 100%);
+}
+
+.period-tab[data-period="seconda"]::before {
+  background: linear-gradient(135deg, var(--seconda-terracotta) 0%, var(--seconda-verdaccio) 100%);
+}
+
+.period-tab[data-period="terza"]::before {
+  background: linear-gradient(135deg, var(--terza-ultramarine) 0%, var(--terza-crimson) 100%);
+}
+
+.period-tab:hover::before,
+.period-tab.active::before {
+  opacity: 0.4;
+}
+
+.period-tab:hover,
+.period-tab.active {
+  border-color: var(--antique-gold);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4), 0 0 30px rgba(201, 162, 39, 0.1);
+}
+
+.period-tab-content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5rem;
+  background: linear-gradient(180deg, transparent 0%, rgba(13, 11, 9, 0.8) 100%);
+}
+
+.period-era {
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: var(--antique-gold);
+  margin-bottom: 0.15rem;
+}
+
+.period-name {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  letter-spacing: 0.1em;
+  color: var(--cream);
+  margin-bottom: 0.15rem;
+}
+
+.period-years {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: var(--warm-gray);
+}
+
+.period-subtitle {
+  display: none;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0 1rem 0.5rem;
+}
+
+.nav-link {
+  font-family: var(--font-label);
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  color: var(--warm-gray);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  transition: all var(--duration-med) var(--ease-gentle);
+}
+
+.nav-link:hover {
+  color: var(--cream);
+  background: rgba(201, 162, 39, 0.1);
+}
+
+.nav-link.active {
+  color: var(--antique-gold);
+  background: rgba(201, 162, 39, 0.15);
+}
+
+@media (max-width: 1024px) {
+  .periods-nav {
+    flex-wrap: wrap;
+  }
+
+  .period-tab {
+    width: calc(50% - 0.5rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .periods-nav {
+    padding: 1rem;
+    gap: 0.5rem;
+  }
+
+  .period-tab {
+    width: 100%;
+    height: 120px;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    padding: 0 1rem 1rem;
+  }
+
+  .nav-link {
+    font-size: 0.75rem;
+    padding: 0.4rem 0.8rem;
+  }
+}

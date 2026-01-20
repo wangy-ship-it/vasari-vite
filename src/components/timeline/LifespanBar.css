@@ -1,0 +1,69 @@
+.timeline-container {
+  flex: 1;
+  position: relative;
+  height: 36px;
+}
+
+.lifespan-bar {
+  position: absolute;
+  height: 26px;
+  top: 5px;
+  border-radius: 13px;
+  transition: all var(--duration-med) var(--ease-gentle);
+  display: flex;
+  align-items: center;
+  overflow: visible;
+  box-shadow:
+    inset 0 2px 4px rgba(255, 255, 255, 0.15),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.2),
+    0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Period-based default colors (for painters) */
+.lifespan-bar[data-period="prima"] {
+  background: linear-gradient(180deg, var(--prima-gold) 0%, var(--prima-ochre) 100%);
+}
+
+.lifespan-bar[data-period="seconda"] {
+  background: linear-gradient(180deg, var(--seconda-terracotta) 0%, #a85540 100%);
+}
+
+.lifespan-bar[data-period="terza"] {
+  background: linear-gradient(180deg, #2a4a8e 0%, var(--terza-ultramarine) 100%);
+}
+
+/* Discipline-based overrides */
+.lifespan-bar.sculptor {
+  background: linear-gradient(180deg, #8a9b7e, #5a6b4e) !important;
+}
+
+.lifespan-bar.architect {
+  background: linear-gradient(180deg, #7b8b9b, #4a5a6b) !important;
+}
+
+.lifespan-bar.multi {
+  background: linear-gradient(180deg, var(--gold-light), var(--antique-gold)) !important;
+}
+
+/* Subtle end caps */
+.lifespan-bar::before,
+.lifespan-bar::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  height: 16px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lifespan-bar::before {
+  left: 4px;
+}
+
+.lifespan-bar::after {
+  right: 4px;
+}
+
+/* Hover effect is applied from parent ArtistRow */

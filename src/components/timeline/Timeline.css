@@ -1,0 +1,155 @@
+.timeline {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem 4rem;
+}
+
+.period-section {
+  animation: fadeIn 0.5s var(--ease-gentle);
+}
+
+.period-header {
+  text-align: center;
+  padding: 1.5rem 2rem;
+  margin-bottom: 1rem;
+}
+
+.period-title {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  letter-spacing: 0.2em;
+  margin-bottom: 0.5rem;
+}
+
+.period-title.period-all {
+  color: var(--antique-gold);
+}
+
+.period-title.period-prima {
+  color: var(--prima-gold);
+}
+
+.period-title.period-seconda {
+  color: var(--seconda-terracotta);
+}
+
+.period-title.period-terza {
+  color: var(--terza-ultramarine);
+}
+
+.period-description {
+  font-style: italic;
+  color: var(--warm-gray);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.artists-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  background: var(--umber);
+  border: 1px solid var(--stone);
+  border-top: none;
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  padding: 0.5rem 0;
+  box-shadow: inset 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.no-results {
+  text-align: center;
+  color: var(--warm-gray);
+  padding: 2rem;
+  font-style: italic;
+}
+
+.stats-bar {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  padding: 2.5rem 2rem;
+  margin-top: 3rem;
+  position: relative;
+  background: linear-gradient(180deg, transparent 0%, rgba(26, 22, 20, 0.5) 100%);
+}
+
+/* Decorative line with ornaments */
+.stats-bar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--antique-gold) 20%, var(--antique-gold) 80%, transparent);
+}
+
+.stats-bar::after {
+  content: '\2726';
+  position: absolute;
+  top: -0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+  color: var(--antique-gold);
+  background: var(--walnut);
+  padding: 0 0.75rem;
+}
+
+.stat-item {
+  text-align: center;
+  position: relative;
+  padding: 0 1.5rem;
+}
+
+/* Decorative dividers between stats */
+.stat-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: -2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(180deg, transparent, var(--stone), transparent);
+}
+
+.stat-value {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  color: var(--antique-gold);
+  text-shadow: 0 2px 10px rgba(201, 162, 39, 0.3);
+  line-height: 1;
+}
+
+.stat-label {
+  font-family: var(--font-label);
+  font-size: 0.7rem;
+  color: var(--warm-gray);
+  letter-spacing: 0.2em;
+  margin-top: 0.5rem;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .timeline {
+    padding: 0 1rem 2rem;
+  }
+
+  .period-header {
+    padding: 2rem 1rem;
+  }
+
+  .period-title {
+    font-size: 1.75rem;
+  }
+
+  .stats-bar {
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .stat-value {
+    font-size: 1.5rem;
+  }
+}

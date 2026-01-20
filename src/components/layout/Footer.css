@@ -1,0 +1,22 @@
+.footer {
+  text-align: center;
+  padding: 3rem 2rem;
+  border-top: 1px solid var(--stone);
+  margin-top: 2rem;
+}
+
+.footer-quote {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--parchment);
+  max-width: 600px;
+  margin: 0 auto 1rem;
+  opacity: 0.8;
+}
+
+.footer-attribution {
+  font-family: var(--font-label);
+  font-size: 0.8rem;
+  color: var(--warm-gray);
+  letter-spacing: 0.1em;
+}

@@ -1,0 +1,83 @@
+.controls-bar {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1.25rem 2rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  background: linear-gradient(180deg, rgba(26, 22, 20, 0.8) 0%, transparent 100%);
+  border-bottom: 1px solid rgba(61, 54, 50, 0.5);
+  position: relative;
+}
+
+.control-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.control-group label {
+  font-family: var(--font-label);
+  font-size: 0.7rem;
+  color: var(--warm-gray);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.control-group select,
+.control-group input {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  padding: 0.6rem 1.25rem;
+  background: var(--umber);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-sm);
+  color: var(--cream);
+  cursor: pointer;
+  transition: all var(--duration-med) var(--ease-gentle);
+  min-width: 140px;
+}
+
+.control-group select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%236b5f56' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  padding-right: 2.5rem;
+}
+
+.control-group select:hover,
+.control-group input:hover {
+  border-color: var(--warm-gray);
+  background-color: rgba(42, 36, 32, 0.8);
+}
+
+.control-group select:focus,
+.control-group input:focus {
+  outline: none;
+  border-color: var(--antique-gold);
+  box-shadow: 0 0 0 2px rgba(201, 162, 39, 0.15);
+}
+
+.control-group input::placeholder {
+  color: var(--stone);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .controls-bar {
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .control-group {
+    flex: 1 1 100%;
+    justify-content: space-between;
+  }
+
+  .control-group select,
+  .control-group input {
+    flex: 1;
+    max-width: 200px;
+  }
+}

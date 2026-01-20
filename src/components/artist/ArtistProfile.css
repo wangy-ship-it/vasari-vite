@@ -1,0 +1,102 @@
+.artist-profile {
+  padding-bottom: 4rem;
+}
+
+.connections-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.connections-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.connection-group {
+  background: var(--umber);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+}
+
+.connection-label {
+  font-family: var(--font-label);
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  color: var(--warm-gray);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--stone);
+}
+
+.connection-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.connection-item {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(61, 54, 50, 0.5);
+}
+
+.connection-item:last-child {
+  border-bottom: none;
+}
+
+.connection-link {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  color: var(--cream);
+  text-decoration: none;
+  transition: color var(--duration-med);
+}
+
+.connection-link:hover {
+  color: var(--antique-gold);
+}
+
+.connection-type {
+  display: inline-block;
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+  margin-left: 0.5rem;
+  text-transform: capitalize;
+}
+
+.connection-type.type-master-student {
+  background: rgba(184, 149, 42, 0.2);
+  color: var(--prima-gold);
+}
+
+.connection-type.type-stylistic {
+  background: rgba(196, 101, 74, 0.2);
+  color: var(--seconda-terracotta);
+}
+
+.connection-type.type-collaborator {
+  background: rgba(30, 58, 110, 0.3);
+  color: #6b8fc4;
+}
+
+.connection-desc {
+  font-size: 0.85rem;
+  color: var(--warm-gray);
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .connections-section {
+    padding: 1rem;
+  }
+
+  .connections-grid {
+    grid-template-columns: 1fr;
+  }
+}
